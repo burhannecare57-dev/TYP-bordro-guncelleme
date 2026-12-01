@@ -1,0 +1,5 @@
+{
+  "version": "1.1.0",
+  "release_date": "2026-12-01",
+  "notes": "Kurum/Program Excel yükleme, rol ve bilgisayar bazlı Onaylayanlar, Katılımcı Excel'e aktarma ve hata filtresi, Yedekten Geri Yükleme, daraltılabilir ikon sol menü ve Online/Manuel Güncelleme Merkezi eklendi."
+}
