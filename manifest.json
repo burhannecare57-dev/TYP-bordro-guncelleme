@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "release_date": "2026-12-01",
-  "download_url": "https://raw.githubusercontent.com/burhannecare57-dev/TYP-bordro-guncelleme/main/packages/IskurBordro_Guncelleme_v1.1.0.zip",
-  "sha256": "b3baf00149625bcf165e1d2c6a7d8893740c615e37d78185841f09eb4c3cfab9",
-  "notes": "Kurum/Program Excel yükleme, rol ve bilgisayar bazlı Onaylayanlar, Katılımcı Excel'e aktarma ve hata filtresi, Yedekten Geri Yükleme, daraltılabilir ikon sol menü ve Online/Manuel Güncelleme Merkezi eklendi."
+  "download_url": "https://raw.githubusercontent.com/burhannecare57-dev/TYP-bordro-guncelleme/main/packages/IskurBordro_Guncelleme_v1.1.1.zip",
+  "sha256": "ead8b1ac0d46d5c6f06f4d45751d2d2fe1d46a57ef43f2e77998e3a722cdaa68",
+  "notes": "Otomatik sürüm ilerleme kuralı (v1.1.1..v1.1.10->v1.2.0), update/ klasörü arşivi, güncellenmiş IskurBordro.exe ve Portable paket desteği eklendi."
 }

@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "release_date": "2026-12-01",
-  "notes": "Kurum/Program Excel yükleme, rol ve bilgisayar bazlı Onaylayanlar, Katılımcı Excel'e aktarma ve hata filtresi, Yedekten Geri Yükleme, daraltılabilir ikon sol menü ve Online/Manuel Güncelleme Merkezi eklendi."
+  "notes": "Otomatik sürüm ilerleme kuralı (v1.1.1..v1.1.10->v1.2.0), update/ klasörü arşivi, güncellenmiş IskurBordro.exe ve Portable paket desteği eklendi."
 }
