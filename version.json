@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
-  "release_date": "2026-12-01",
-  "notes": "Otomatik sürüm ilerleme kuralı (v1.1.1..v1.1.10->v1.2.0), update/ klasörü arşivi, güncellenmiş IskurBordro.exe ve Portable paket desteği eklendi."
+  "version": "1.1.2",
+  "release_date": "2026-12-07",
+  "notes": "SGK Tahakkuk Fişi vs. Bordro Mutabakatı bölümüne Çalışan Sayısı, Toplam Gün ve Genel Toplam satırı eklendi."
 }

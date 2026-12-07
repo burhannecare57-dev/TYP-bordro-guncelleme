@@ -6,13 +6,14 @@ Bu depo, **TYP & İUP Bordro ve SGK Bildirge Sistemi** için online ve manuel g�
 
 | Sürüm | Yayın Tarihi | Güncelleme Paketi | SHA-256 |
 |---|---|---|---|
-| **v1.1.1** | 2026-12-01 | [`IskurBordro_Guncelleme_v1.1.1.zip`](packages/IskurBordro_Guncelleme_v1.1.1.zip) | `ead8b1ac0d46d5c6f06f4d45751d2d2fe1d46a57ef43f2e77998e3a722cdaa68` |
+| **v1.1.2** | 2026-12-07 | [`IskurBordro_Guncelleme_v1.1.2.zip`](packages/IskurBordro_Guncelleme_v1.1.2.zip) | `b29481dd4828e10a3e89aecb69dbebc5594b42fd62e3138de00f7eb56810ffc4` |
 
-### Sürüm Notları (v1.1.1)
+### Sürüm Notları (v1.1.2)
 
-Otomatik sürüm ilerleme kuralı (v1.1.1..v1.1.10->v1.2.0), update/ klasörü arşivi, güncellenmiş IskurBordro.exe ve Portable paket desteği eklendi.
+SGK Tahakkuk Fişi vs. Bordro Mutabakatı bölümüne Çalışan Sayısı, Toplam Gün ve Genel Toplam satırı eklendi.
 
 ## Yayınlanmış Paketler
 
+- [`IskurBordro_Guncelleme_v1.1.2.zip`](packages/IskurBordro_Guncelleme_v1.1.2.zip) (316 KB)
 - [`IskurBordro_Guncelleme_v1.1.1.zip`](packages/IskurBordro_Guncelleme_v1.1.1.zip) (316 KB)
 - [`IskurBordro_Guncelleme_v1.1.0.zip`](packages/IskurBordro_Guncelleme_v1.1.0.zip) (312 KB)
