@@ -1,7 +1,7 @@
 {
-  "version": "1.1.3",
+  "version": "1.1.4",
   "release_date": "2026-12-09",
-  "download_url": "https://raw.githubusercontent.com/burhannecare57-dev/TYP-bordro-guncelleme/main/packages/IskurBordro_Guncelleme_v1.1.3.zip",
-  "sha256": "ca7fc2e6ac43150e693560abb2d574b10327dd7f4eaf036c5637a34951e440d0",
-  "notes": "SGK Bilgileri ve program bazlı sicil seçimi, 4 kademeli kademe-duyarlı Onaylayanlar, İcra virgüllü tutar/çoklu alacaklı/Excel toplu yükleme, kalıcı katılımcı hata filtresi, dönem aralığı birleşik Kişi Bordrosu ve XLSM uyumlu Puantaj/Hakediş/Harcama Pusulası eklendi."
+  "download_url": "https://raw.githubusercontent.com/burhannecare57-dev/TYP-bordro-guncelleme/main/packages/IskurBordro_Guncelleme_v1.1.4.zip",
+  "sha256": "7cf0a734f814139d67374de6ddaa4d0728c8f497ff24720bb189fb3a1689d43b",
+  "notes": "XLSM uyumlu Bordro üst onaylayanlar (Harcama Yetkilisi tek hücrede üstte Ad Soyad altta Ünvan + imza boşlukları), ADMIN standart onaylayan kuralı, Bireysel Kişi Bordrosu dinamik imza bloğu ve kişi adıyla kayıt, granüler kullanıcı yetki matrisi (tikleyerek işlem seçimi), Kontrol Paneli aktif program bazlı KPI/özet tablosu ve Kurum/Program silme butonları eklendi."
 }

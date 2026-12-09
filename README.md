@@ -6,14 +6,15 @@ Bu depo, **TYP & İUP Bordro ve SGK Bildirge Sistemi** için online ve manuel g�
 
 | Sürüm | Yayın Tarihi | Güncelleme Paketi | SHA-256 |
 |---|---|---|---|
-| **v1.1.3** | 2026-12-09 | [`IskurBordro_Guncelleme_v1.1.3.zip`](packages/IskurBordro_Guncelleme_v1.1.3.zip) | `ca7fc2e6ac43150e693560abb2d574b10327dd7f4eaf036c5637a34951e440d0` |
+| **v1.1.4** | 2026-12-09 | [`IskurBordro_Guncelleme_v1.1.4.zip`](packages/IskurBordro_Guncelleme_v1.1.4.zip) | `7cf0a734f814139d67374de6ddaa4d0728c8f497ff24720bb189fb3a1689d43b` |
 
-### Sürüm Notları (v1.1.3)
+### Sürüm Notları (v1.1.4)
 
-SGK Bilgileri ve program bazlı sicil seçimi, 4 kademeli kademe-duyarlı Onaylayanlar, İcra virgüllü tutar/çoklu alacaklı/Excel toplu yükleme, kalıcı katılımcı hata filtresi, dönem aralığı birleşik Kişi Bordrosu ve XLSM uyumlu Puantaj/Hakediş/Harcama Pusulası eklendi.
+XLSM uyumlu Bordro üst onaylayanlar (Harcama Yetkilisi tek hücrede üstte Ad Soyad altta Ünvan + imza boşlukları), ADMIN standart onaylayan kuralı, Bireysel Kişi Bordrosu dinamik imza bloğu ve kişi adıyla kayıt, granüler kullanıcı yetki matrisi (tikleyerek işlem seçimi), Kontrol Paneli aktif program bazlı KPI/özet tablosu ve Kurum/Program silme butonları eklendi.
 
 ## Yayınlanmış Paketler
 
+- [`IskurBordro_Guncelleme_v1.1.4.zip`](packages/IskurBordro_Guncelleme_v1.1.4.zip) (344 KB)
 - [`IskurBordro_Guncelleme_v1.1.3.zip`](packages/IskurBordro_Guncelleme_v1.1.3.zip) (334 KB)
 - [`IskurBordro_Guncelleme_v1.1.2.zip`](packages/IskurBordro_Guncelleme_v1.1.2.zip) (316 KB)
 - [`IskurBordro_Guncelleme_v1.1.1.zip`](packages/IskurBordro_Guncelleme_v1.1.1.zip) (316 KB)
